@@ -11,6 +11,10 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nirmal-sharma-585aa9216)
 [![GitHub](https://img.shields.io/badge/GitHub-Kushagra--nirmal-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kushagra-nirmal)
 [![Email](https://img.shields.io/badge/Email-012345nirmal%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:012345nirmal@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-%40er__kushagraaa-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/er_kushagraaa)
+[![Facebook](https://img.shields.io/badge/Facebook-Er%20Nirmal%20Sharma-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/)
+[![Snapchat](https://img.shields.io/badge/Snapchat-Add%20Me-FFFC00?style=for-the-badge&logo=snapchat&logoColor=black)](https://www.snapchat.com/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat%20with%20me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/917618089673)
 [![Profile Views](https://komarev.com/ghpvc/?username=Kushagra-nirmal&label=Profile%20Views&color=1f6feb&style=for-the-badge)](https://github.com/Kushagra-nirmal)
 
 > *"I find what's actually broken in a process, and build AI that fixes it."*
@@ -34,7 +38,7 @@
 
 | 🤖 AI Projects | 💻 Repositories | 🎓 Graduation | 📄 Research |
 |:---:|:---:|:---:|:---:|
-| **5+** | **11** | **2027** | **1 Paper Submitted** |
+| **5+** | **12** | **2027** | **1 Paper Submitted** |
 | Agentic AI, Attendance, Expense, Weather, Ad Blocker | Public on GitHub | B.Tech CSE (AI & ML) | SupportAI & JARVIS |
 
 ---
@@ -110,6 +114,11 @@
 Open to ML/AI internships, fresher roles & collaborations.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nirmal--sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nirmal-sharma-585aa9216)
+
+[![Instagram](https://img.shields.io/badge/Instagram-%40er__kushagraaa-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/er_kushagraaa)
+[![Facebook](https://img.shields.io/badge/Facebook-Er%20Nirmal%20Sharma-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/)
+[![Snapchat](https://img.shields.io/badge/Snapchat-Add%20Me-FFFC00?style=for-the-badge&logo=snapchat&logoColor=black)](https://www.snapchat.com/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat%20with%20me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/917618089673)
 
 ⭐ *Thanks for visiting my profile!*
 
