@@ -4,7 +4,7 @@
 
 # Hi, I'm Nirmal Sharma 👋
 
-### B.Tech CSE (AI & ML) Student | AI Engineer in Making | Full-Stack Developer
+### B.Tech CSE (AI & ML) Student | AI/ML + Full-Stack Projects
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Building+AI+that+solves+real+problems;Python+%7C+Machine+Learning+%7C+Deep+Learning;React+%7C+FastAPI+%7C+LangGraph;Final-Year+Student+%40+BIT%2C+Gorakhpur;Open+to+AI+%2F+ML+Opportunities" alt="Typing SVG" />
 
@@ -25,21 +25,21 @@
 
 ## 🚀 About Me
 
-- 🎓 Final-year **B.Tech CSE (AI & ML)** student at **Buddha Institute of Technology, Gorakhpur** (2027)
-- 🤖 Building **agentic AI systems (B.Tech project)** — LangGraph, LLM APIs, RAG
-- 💻 Full-stack developer — **React, FastAPI, Node.js, PostgreSQL, Docker**
-- 📄 Research paper submitted (journal confirmation pending): *Agentic AI System for Customer Support*
+- 🎓 Final-year **B.Tech CSE (AI & ML)** student at **Buddha Institute of Technology, Gorakhpur** (graduating 2027)
+- 🤖 Building **agentic AI systems** as B.Tech projects — LangGraph, LLM APIs, RAG
+- 💻 Full-stack projects with **React, FastAPI, Node.js and PostgreSQL**
+- 🎓 Final-year team project (in progress): AI-based smart attendance using face recognition
+- 📄 Co-authored research paper submitted on agentic AI for customer support (journal confirmation pending)
 - 📍 Gorakhpur / Lucknow, Uttar Pradesh, India
 - 🎯 Open to **ML / AI Intern & Fresher roles**
 
 ---
 
-## 📊 Impact
+## 📌 Currently
 
-| 🤖 AI Projects | 💻 Repositories | 🎓 Graduation | 📄 Research |
-|:---:|:---:|:---:|:---:|
-| **5+** | **18** | **2027** | **1 Paper Submitted** |
-| Agentic AI, Attendance, Expense, Weather, Ad Blocker | Public on GitHub | B.Tech CSE (AI & ML) | Journal confirmation pending |
+- **18 public repositories** — AI/ML, full-stack and hardware projects (see pinned repos below)
+- **Graduating 2027** — B.Tech CSE (AI & ML), BIT Gorakhpur
+- **1 research paper submitted** — journal confirmation pending
 
 ---
 
@@ -74,16 +74,14 @@
 
 ## 💼 Selected Work
 
-| Project | What it does | Stack |
+| Project | What it is | Stack |
 |---|---|---|
-| 🤖 **[AI-Powered Customer Support](https://github.com/Kushagra-nirmal/AI-Powered-Customer-Support-for-Modern-Bussiness)** | Agentic AI for customer support (B.Tech project) — multimodal, LangGraph-orchestrated | React, FastAPI, LangGraph, pgvector, Docker |
-| 🏥 **[Tadashii Med AI](https://github.com/Kushagra-nirmal/tadashii-med-ai)** | Medical AI assistant project | Python, AI/ML |
-| 🛡️ **[Genesis Shadow](https://github.com/Kushagra-nirmal/genesis-shadow)** | AI security / shadow analysis project | Python, React |
-| 💰 **[Smart Expense Calculator AI](https://github.com/Kushagra-nirmal/smart-expense-calculator-ai-)** | AI-powered expense tracking & management | JavaScript, AI Integration |
-| 🌦️ **[Weather App](https://github.com/Kushagra-nirmal/weather-app)** | Live weather forecast app | JavaScript |
-| 🧾 **[Expense Tracker](https://github.com/Kushagra-nirmal/expense-tracker)** | Personal expense management | JavaScript |
-| 🌐 **[Fullstack MERN + AI](https://github.com/Kushagra-nirmal/fullstack)** | Full-stack web development with AI integration | MERN, AI |
-| 🎓 **AI-Based Smart Attendance System** | Face-recognition attendance — final-year project | Python, Face Recognition |
+| 🤖 **[Agentic AI Customer Support](https://github.com/Kushagra-nirmal/AI-Powered-Customer-Support-for-Modern-Bussiness)** | Agentic AI customer-support system (B.Tech project) — LangGraph-orchestrated agents with tests and evals | React, FastAPI, LangGraph, pgvector, Docker |
+| 🩺 **[Tadashii Med AI](https://github.com/Kushagra-nirmal/tadashii-med-ai)** | Health-journal prototype — journal entries, doctor summary and care directory (demo only, not medical advice) | Flask, SQLite |
+| 🛡️ **[Genesis Shadow](https://github.com/Kushagra-nirmal/genesis-shadow)** | Personal AI assistant in development — FastAPI backend with approval gateway and Python tests | FastAPI, React |
+| 💰 **[Smart Expense Calculator AI](https://github.com/Kushagra-nirmal/smart-expense-calculator-ai-)** | Full-stack expense tracker with auth, charts and AI analysis; PWA + Android build | React, Vite, Express |
+| 🌦️ **[Weather App](https://github.com/Kushagra-nirmal/weather-app)** | Weather forecast app — hourly/daily forecast, geolocation, pinned locations | HTML, CSS, JavaScript |
+| 🚂 **[Automatic Railway Crossing](https://github.com/Kushagra-nirmal/automatic-railway-crossing)** | ESP32 tabletop level-crossing model — IR sensors, servo gates, buzzer and fault latch | ESP32, C++ |
 
 ---
 
