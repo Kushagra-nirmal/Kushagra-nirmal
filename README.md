@@ -26,9 +26,9 @@
 ## 🚀 About Me
 
 - 🎓 Final-year **B.Tech CSE (AI & ML)** student at **Buddha Institute of Technology, Gorakhpur** (2027)
-- 🤖 Building **production-grade Agentic AI systems** — LangGraph, LLM APIs, RAG
+- 🤖 Building **agentic AI systems (B.Tech project)** — LangGraph, LLM APIs, RAG
 - 💻 Full-stack developer — **React, FastAPI, Node.js, PostgreSQL, Docker**
-- 📄 Research paper submitted: *Production-Grade Agentic AI System for Customer Support*
+- 📄 Research paper submitted (journal confirmation pending): *Agentic AI System for Customer Support*
 - 📍 Gorakhpur / Lucknow, Uttar Pradesh, India
 - 🎯 Open to **ML / AI Intern & Fresher roles**
 
@@ -38,8 +38,8 @@
 
 | 🤖 AI Projects | 💻 Repositories | 🎓 Graduation | 📄 Research |
 |:---:|:---:|:---:|:---:|
-| **5+** | **12** | **2027** | **1 Paper Submitted** |
-| Agentic AI, Attendance, Expense, Weather, Ad Blocker | Public on GitHub | B.Tech CSE (AI & ML) | SupportAI & JARVIS |
+| **5+** | **18** | **2027** | **1 Paper Submitted** |
+| Agentic AI, Attendance, Expense, Weather, Ad Blocker | Public on GitHub | B.Tech CSE (AI & ML) | Journal confirmation pending |
 
 ---
 
@@ -76,7 +76,9 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🤖 **[AI-Powered Customer Support](https://github.com/Kushagra-nirmal/AI-Powered-Customer-Support-for-Modern-Bussiness)** | Production-grade agentic AI for customer support — multimodal, LangGraph-orchestrated | React, FastAPI, LangGraph, pgvector, Docker |
+| 🤖 **[AI-Powered Customer Support](https://github.com/Kushagra-nirmal/AI-Powered-Customer-Support-for-Modern-Bussiness)** | Agentic AI for customer support (B.Tech project) — multimodal, LangGraph-orchestrated | React, FastAPI, LangGraph, pgvector, Docker |
+| 🏥 **[Tadashii Med AI](https://github.com/Kushagra-nirmal/tadashii-med-ai)** | Medical AI assistant project | Python, AI/ML |
+| 🛡️ **[Genesis Shadow](https://github.com/Kushagra-nirmal/genesis-shadow)** | AI security / shadow analysis project | Python, React |
 | 💰 **[Smart Expense Calculator AI](https://github.com/Kushagra-nirmal/smart-expense-calculator-ai-)** | AI-powered expense tracking & management | JavaScript, AI Integration |
 | 🌦️ **[Weather App](https://github.com/Kushagra-nirmal/weather-app)** | Live weather forecast app | JavaScript |
 | 🧾 **[Expense Tracker](https://github.com/Kushagra-nirmal/expense-tracker)** | Personal expense management | JavaScript |
